@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
@@ -36,8 +37,7 @@ export function Navbar() {
             )}
         >
             <Link href="/" className="font-manrope font-bold text-xl tracking-tight z-50 text-secondary flex items-center gap-2">
-                <div className="w-8 h-8 rounded bg-primary text-white flex items-center justify-center font-bold">P</div>
-                <span>Pragvi IntelliFin</span>
+                <Image src="/logo.png" alt="Pragvi IntelliFin Logo" width={180} height={40} className="w-auto h-8" priority />
             </Link>
 
             <nav className="hidden md:flex items-center gap-8">
